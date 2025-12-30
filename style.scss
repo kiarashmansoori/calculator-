@@ -1,0 +1,144 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+@mixin m($t, $r, $b, $l) {
+  margin-top: $t;
+  margin-right: $r;
+  margin-bottom: $b;
+  margin-left: $l;
+}
+@mixin btn {
+  background-color: rgb(26, 22, 22);
+  color: rgb(162, 162, 162);
+  width: 67px;
+  height: 67px;
+  border-radius: 50%;
+  font-size: 35px;
+  border: none;
+  outline: none;
+  cursor: pointer;
+}
+body {
+  height: 100vh;
+  background-color: rgb(26, 22, 22);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.container {
+  background-color: rgb(57, 250, 92);
+  width: 470px;
+  height: 600px;
+  border-radius: 10px;
+  box-shadow: rgba(255, 255, 255, 0.541) 0px 5px 15px;
+
+  input[name="v"] {
+    width: 100%;
+    height: 110px;
+    background-color: rgb(57, 250, 92);
+    border-radius: 10px 10px 0 0;
+    font-size: 60px;
+    text-align: right;
+    padding: 5px;
+    border: none;
+    outline: none;
+    border-bottom: 3px solid rgb(26, 22, 22);
+  }
+  .row2 {
+    margin: 20px 0px;
+    h2 {
+      display: inline-block;
+      font-size: 25px;
+    }
+    input[name="C"] {
+      @include btn;
+      @include m(8px, 8px, 8px, 30px);
+    }
+  }
+  .row3 {
+    input[name="b7"] {
+      @include btn;
+      @include m(8px, 8px, 8px, 30px);
+    }
+    input[name="b8"] {
+      @include btn;
+      @include m(8px, 8px, 8px, 8px);
+    }
+    input[name="b9"] {
+      @include btn;
+      @include m(8px, 8px, 8px, 8px);
+    }
+    input[name="badd"] {
+      @include btn;
+      @include m(8px, 8px, 8px, 8px);
+    }
+    input[name="sqr"] {
+      @include btn;
+      @include m(8px, 8px, 8px, 8px);
+    }
+  }
+  .row4 {
+    input[name="b4"] {
+      @include btn;
+      @include m(8px, 8px, 8px, 30px);
+    }
+    input[name="b5"] {
+      @include btn;
+      @include m(8px, 8px, 8px, 8px);
+    }
+    input[name="b6"] {
+      @include btn;
+      @include m(8px, 8px, 8px, 8px);
+    }
+    input[name="bm"] {
+      @include btn;
+      @include m(8px, 8px, 8px, 8px);
+    }
+    input[name="round"] {
+      @include btn;
+      @include m(8px, 8px, 8px, 8px);
+    }
+  }
+  .row5 {
+    input[name="b1"] {
+      @include btn;
+      @include m(8px, 8px, 8px, 30px);
+    }
+    input[name="b2"] {
+      @include btn;
+      @include m(8px, 8px, 8px, 8px);
+    }
+    input[name="b3"] {
+      @include btn;
+      @include m(8px, 8px, 8px, 8px);
+    }
+    input[name="bz"] {
+      @include btn;
+      @include m(8px, 8px, 8px, 8px);
+    }
+    input[name="abs"] {
+      @include btn;
+      @include m(8px, 8px, 8px, 8px);
+    }
+  }
+  .row6 {
+    input[name="b0"] {
+      @include btn;
+      @include m(8px, 8px, 8px, 30px);
+    }
+    input[name="bmom"] {
+      @include btn;
+      @include m(8px, 8px, 8px, 8px);
+    }
+    input[name="bt"] {
+      @include btn;
+      @include m(8px, 8px, 8px, 8px);
+    }
+    input[name="bmos"] {
+      @include btn;
+      @include m(8px, 8px, 8px, 8px);
+    }
+  }
+}

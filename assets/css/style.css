@@ -1,0 +1,340 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+body {
+  height: 100vh;
+  background-color: rgb(26, 22, 22);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.container {
+  background-color: rgb(57, 250, 92);
+  width: 470px;
+  height: 600px;
+  border-radius: 10px;
+  box-shadow: rgba(255, 255, 255, 0.541) 0px 5px 15px;
+}
+.container input[name=v] {
+  width: 100%;
+  height: 110px;
+  background-color: rgb(57, 250, 92);
+  border-radius: 10px 10px 0 0;
+  font-size: 60px;
+  text-align: right;
+  padding: 5px;
+  border: none;
+  outline: none;
+  border-bottom: 3px solid rgb(26, 22, 22);
+}
+.container .row2 {
+  margin: 20px 0px;
+}
+.container .row2 h2 {
+  display: inline-block;
+  font-size: 25px;
+}
+.container .row2 input[name=C] {
+  background-color: rgb(26, 22, 22);
+  color: rgb(162, 162, 162);
+  width: 67px;
+  height: 67px;
+  border-radius: 50%;
+  font-size: 35px;
+  border: none;
+  outline: none;
+  cursor: pointer;
+  margin-top: 8px;
+  margin-right: 8px;
+  margin-bottom: 8px;
+  margin-left: 30px;
+}
+.container .row3 input[name=b7] {
+  background-color: rgb(26, 22, 22);
+  color: rgb(162, 162, 162);
+  width: 67px;
+  height: 67px;
+  border-radius: 50%;
+  font-size: 35px;
+  border: none;
+  outline: none;
+  cursor: pointer;
+  margin-top: 8px;
+  margin-right: 8px;
+  margin-bottom: 8px;
+  margin-left: 30px;
+}
+.container .row3 input[name=b8] {
+  background-color: rgb(26, 22, 22);
+  color: rgb(162, 162, 162);
+  width: 67px;
+  height: 67px;
+  border-radius: 50%;
+  font-size: 35px;
+  border: none;
+  outline: none;
+  cursor: pointer;
+  margin-top: 8px;
+  margin-right: 8px;
+  margin-bottom: 8px;
+  margin-left: 8px;
+}
+.container .row3 input[name=b9] {
+  background-color: rgb(26, 22, 22);
+  color: rgb(162, 162, 162);
+  width: 67px;
+  height: 67px;
+  border-radius: 50%;
+  font-size: 35px;
+  border: none;
+  outline: none;
+  cursor: pointer;
+  margin-top: 8px;
+  margin-right: 8px;
+  margin-bottom: 8px;
+  margin-left: 8px;
+}
+.container .row3 input[name=badd] {
+  background-color: rgb(26, 22, 22);
+  color: rgb(162, 162, 162);
+  width: 67px;
+  height: 67px;
+  border-radius: 50%;
+  font-size: 35px;
+  border: none;
+  outline: none;
+  cursor: pointer;
+  margin-top: 8px;
+  margin-right: 8px;
+  margin-bottom: 8px;
+  margin-left: 8px;
+}
+.container .row3 input[name=sqr] {
+  background-color: rgb(26, 22, 22);
+  color: rgb(162, 162, 162);
+  width: 67px;
+  height: 67px;
+  border-radius: 50%;
+  font-size: 35px;
+  border: none;
+  outline: none;
+  cursor: pointer;
+  margin-top: 8px;
+  margin-right: 8px;
+  margin-bottom: 8px;
+  margin-left: 8px;
+}
+.container .row4 input[name=b4] {
+  background-color: rgb(26, 22, 22);
+  color: rgb(162, 162, 162);
+  width: 67px;
+  height: 67px;
+  border-radius: 50%;
+  font-size: 35px;
+  border: none;
+  outline: none;
+  cursor: pointer;
+  margin-top: 8px;
+  margin-right: 8px;
+  margin-bottom: 8px;
+  margin-left: 30px;
+}
+.container .row4 input[name=b5] {
+  background-color: rgb(26, 22, 22);
+  color: rgb(162, 162, 162);
+  width: 67px;
+  height: 67px;
+  border-radius: 50%;
+  font-size: 35px;
+  border: none;
+  outline: none;
+  cursor: pointer;
+  margin-top: 8px;
+  margin-right: 8px;
+  margin-bottom: 8px;
+  margin-left: 8px;
+}
+.container .row4 input[name=b6] {
+  background-color: rgb(26, 22, 22);
+  color: rgb(162, 162, 162);
+  width: 67px;
+  height: 67px;
+  border-radius: 50%;
+  font-size: 35px;
+  border: none;
+  outline: none;
+  cursor: pointer;
+  margin-top: 8px;
+  margin-right: 8px;
+  margin-bottom: 8px;
+  margin-left: 8px;
+}
+.container .row4 input[name=bm] {
+  background-color: rgb(26, 22, 22);
+  color: rgb(162, 162, 162);
+  width: 67px;
+  height: 67px;
+  border-radius: 50%;
+  font-size: 35px;
+  border: none;
+  outline: none;
+  cursor: pointer;
+  margin-top: 8px;
+  margin-right: 8px;
+  margin-bottom: 8px;
+  margin-left: 8px;
+}
+.container .row4 input[name=round] {
+  background-color: rgb(26, 22, 22);
+  color: rgb(162, 162, 162);
+  width: 67px;
+  height: 67px;
+  border-radius: 50%;
+  font-size: 35px;
+  border: none;
+  outline: none;
+  cursor: pointer;
+  margin-top: 8px;
+  margin-right: 8px;
+  margin-bottom: 8px;
+  margin-left: 8px;
+}
+.container .row5 input[name=b1] {
+  background-color: rgb(26, 22, 22);
+  color: rgb(162, 162, 162);
+  width: 67px;
+  height: 67px;
+  border-radius: 50%;
+  font-size: 35px;
+  border: none;
+  outline: none;
+  cursor: pointer;
+  margin-top: 8px;
+  margin-right: 8px;
+  margin-bottom: 8px;
+  margin-left: 30px;
+}
+.container .row5 input[name=b2] {
+  background-color: rgb(26, 22, 22);
+  color: rgb(162, 162, 162);
+  width: 67px;
+  height: 67px;
+  border-radius: 50%;
+  font-size: 35px;
+  border: none;
+  outline: none;
+  cursor: pointer;
+  margin-top: 8px;
+  margin-right: 8px;
+  margin-bottom: 8px;
+  margin-left: 8px;
+}
+.container .row5 input[name=b3] {
+  background-color: rgb(26, 22, 22);
+  color: rgb(162, 162, 162);
+  width: 67px;
+  height: 67px;
+  border-radius: 50%;
+  font-size: 35px;
+  border: none;
+  outline: none;
+  cursor: pointer;
+  margin-top: 8px;
+  margin-right: 8px;
+  margin-bottom: 8px;
+  margin-left: 8px;
+}
+.container .row5 input[name=bz] {
+  background-color: rgb(26, 22, 22);
+  color: rgb(162, 162, 162);
+  width: 67px;
+  height: 67px;
+  border-radius: 50%;
+  font-size: 35px;
+  border: none;
+  outline: none;
+  cursor: pointer;
+  margin-top: 8px;
+  margin-right: 8px;
+  margin-bottom: 8px;
+  margin-left: 8px;
+}
+.container .row5 input[name=abs] {
+  background-color: rgb(26, 22, 22);
+  color: rgb(162, 162, 162);
+  width: 67px;
+  height: 67px;
+  border-radius: 50%;
+  font-size: 35px;
+  border: none;
+  outline: none;
+  cursor: pointer;
+  margin-top: 8px;
+  margin-right: 8px;
+  margin-bottom: 8px;
+  margin-left: 8px;
+}
+.container .row6 input[name=b0] {
+  background-color: rgb(26, 22, 22);
+  color: rgb(162, 162, 162);
+  width: 67px;
+  height: 67px;
+  border-radius: 50%;
+  font-size: 35px;
+  border: none;
+  outline: none;
+  cursor: pointer;
+  margin-top: 8px;
+  margin-right: 8px;
+  margin-bottom: 8px;
+  margin-left: 30px;
+}
+.container .row6 input[name=bmom] {
+  background-color: rgb(26, 22, 22);
+  color: rgb(162, 162, 162);
+  width: 67px;
+  height: 67px;
+  border-radius: 50%;
+  font-size: 35px;
+  border: none;
+  outline: none;
+  cursor: pointer;
+  margin-top: 8px;
+  margin-right: 8px;
+  margin-bottom: 8px;
+  margin-left: 8px;
+}
+.container .row6 input[name=bt] {
+  background-color: rgb(26, 22, 22);
+  color: rgb(162, 162, 162);
+  width: 67px;
+  height: 67px;
+  border-radius: 50%;
+  font-size: 35px;
+  border: none;
+  outline: none;
+  cursor: pointer;
+  margin-top: 8px;
+  margin-right: 8px;
+  margin-bottom: 8px;
+  margin-left: 8px;
+}
+.container .row6 input[name=bmos] {
+  background-color: rgb(26, 22, 22);
+  color: rgb(162, 162, 162);
+  width: 67px;
+  height: 67px;
+  border-radius: 50%;
+  font-size: 35px;
+  border: none;
+  outline: none;
+  cursor: pointer;
+  margin-top: 8px;
+  margin-right: 8px;
+  margin-bottom: 8px;
+  margin-left: 8px;
+}/*# sourceMappingURL=style.css.map */
